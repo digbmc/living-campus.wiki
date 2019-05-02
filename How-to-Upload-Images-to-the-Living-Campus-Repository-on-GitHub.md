@@ -1,5 +1,3 @@
-# How to Upload Images to the Living Campus Repository on GitHub
-
 By now, the pictures should be PNG files and, if necessary, compressed and renamed, which means they’re now ready to be uploaded to GitHub.
 
 If you have forked the Living Campus already, you can skip to Part 3.
