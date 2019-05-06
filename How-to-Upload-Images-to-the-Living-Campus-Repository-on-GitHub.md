@@ -9,7 +9,7 @@ If you have a GitHub account but have never uploaded pictures to the Living Camp
 1. Go to [www.github.com](https://www.github.com).
 2. You should see the following page:
    ![GitHub Homepage](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/GitHubHomepage.png)
-3. Choose a username, enter your email, create a password, and then press the sign up.
+3. Choose a username, enter your email, create a password, and then press the "Sign up for free" button on the left column of the box (under "For Individuals & Teams").
 4. An email with the subject “[GitHub] Please verify your email address.” will be sent to the email you provided. Click on the hyperlinked text that says “Verify email address” (on the third line of the email).
 5. You should see your dashboard, which should look like the following page once you have verified your email:
    ![First Login](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/UponLogin.png)
