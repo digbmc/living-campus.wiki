@@ -13,7 +13,7 @@ Be sure to add the name of the file to the img_src column in the lc-data.csv fil
 1. Before uploading the images to the Living Campus project repository on GitHub, ensure that the files are approximately 100 KB in size.
 1. Save a copy of the original image file before compressing in case you need to return to the original.
 1. Images can be compressed using a variety of software or online services.  
-1. For example, tinypng.com can compress up to 20 images at once.
+1. For example, [tinypng.com](tinypng.com) can compress up to 20 images at once.
 
 # *Upload the images*
 1. Make sure that you are in your forked Living Campus repository. When you are in your forked Living Campus repository, you should see the following under the main GitHub menu at the top of the page, it will look similar to this:
