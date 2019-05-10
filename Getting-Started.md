@@ -1,4 +1,4 @@
-# *Part 1 – Create, verify, and set up your free GitHub account.*
+# *Part 1 – Create, verify, and set up your free GitHub account*
 1. Go to [www.github.com](https://www.github.com).
 2. You should see the following page:
    ![GitHub Homepage](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/GitHubHomepage.png)
@@ -8,7 +8,7 @@
    ![First Login](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/UponLogin.png)
 *Please note that your username will be where the blur is in the upper left of the window, and your default profile picture may be different.*
 
-# *Part 2 – Fork the Living Campus repository from Digital Scholarship’s account.*
+# *Part 2 – Fork the Living Campus repository from Digital Scholarship’s account*
 1. Find Bryn Mawr College’s Digital Scholarship page on GitHub by visiting: [www.github.com/digbmc](https://www.github.com/digbmc). *Please note that you don’t need to log out of your account (and you shouldn’t!).*
 2. Click on the highlighted “digbmc”. The top of Digital Scholarship’s GitHub page looks like this:
    ![@digbmc GitHub Page](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/@digbmcGitHubPage.png)
