@@ -15,7 +15,7 @@ Be sure to add the name of the file to the img_src column in the lc-data.csv fil
 * _Images can be compressed using a variety of software or online services._ 
 * _For example, [tinypng.com](tinypng.com) can compress up to 20 images at once._
 
-# *Upload the images*
+# *Upload the Images*
 1. Make sure that you are in your forked Living Campus repository. When you are in your forked Living Campus repository, you should see the following under the main GitHub menu at the top of the page, it will look similar to this:
 ![Personal Forked Repository](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/PersonalForkedRepository.png)
 *Please note that the blurred area will have the username that you chose for your GitHub account.*
@@ -28,7 +28,7 @@ Be sure to add the name of the file to the img_src column in the lc-data.csv fil
 1. In the box that says, “Add files via upload”, leave it empty. You don't need to enter anything here.
 1. Click the green button that says, “Commit changes.”
 
-# *Push images upstream to the original Living Campus project*
+# *Push Images to the Original Living Campus Project*
 1. You will then be taken into your main, forked living-campus repository and will see the same page you did at the end of step 10 and beginning of step 11. Switch over to the Pull requests tab by clicking on “Pull requests” (next to the Code tab). It will look like this:
 ![Code / Pull requests / Projects / Wiki / Insights / Settings](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/CodePullrequestsProjectsWikiInsightsSettings.png)
 1. Click on the green button that says, “New pull request.” You will now see something like this:
