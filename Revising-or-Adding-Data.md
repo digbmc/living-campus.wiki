@@ -2,9 +2,9 @@ _For Staff and Students Contributing Data_
 
 To request access to the shared Google spreadsheet “lc-data," email digitalscholarship@bmc.
 
-# Adding or revising data
+# Update data
 
-The following is a guide to the data fields with examples:
+The following is a guide to the Living Campus data fields with examples:
 * **donation_id** (required) a unique, sequential number for each tree or object (e.g. 157)
 * **img_src** (optional) a unique name for the object or tree that matches the donation_id  (e.g. LC_157.png) Please see [Processing Images](https://github.com/digbmc/living-campus/wiki/Processing-Images) for more information about how to prepare images for use on the site. 
 * **item** (required) a name or description of the object or tree 
