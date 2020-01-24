@@ -1,8 +1,8 @@
-# For Staff and Students Contributing Data
+_For Staff and Students Contributing Data_
 
 To request access to the shared Google spreadsheet “lc-data," email digitalscholarship@bmc.
 
-## Adding or revising data
+# Adding or revising data
 
 The following is a guide to the data fields with examples:
 * **donation_id** (required) a unique, sequential number for each tree or object (e.g. 157)
@@ -19,6 +19,6 @@ The following is a guide to the data fields with examples:
 * **state_champ** (required) whether this tree is listed as a state champion. Enter “no” if it is not a state champion, if it is unknown, or if it is an object. 
 * **arbor_note** (optional) used by the Associate Director for Grounds to associate the data entry with a private database. Only the Associate Director for Grounds should update this number. 
 
-## Notify Digital Scholarship Staff of Updates
+# Notify Digital Scholarship Staff of Updates
 
 When data is updated and ready to be loaded into the map, the staff member or student who entered the data should notify digitalscholarship@bmc. If any photos have been added, those photos should also be emailed at this time, clearly labeled to coincide with their unique donation_id.
