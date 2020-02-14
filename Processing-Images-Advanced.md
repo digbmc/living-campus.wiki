@@ -20,7 +20,7 @@ Be sure to add the name of the file to the img_src column in the lc-data.csv fil
 
 ## *Upload the Images*
 1. Make sure that you are in your forked Living Campus repository. When you are in your forked Living Campus repository, you should see the following under the main GitHub menu at the top of the page, it will look similar to this:
-![Personal Forked Repository](http://nishachoudhary.me/assets/images/how-to-guides/GitHub/PersonalForkedRepository.png)
+![Personal Forked Repository](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/PersonalForkedRepository.png)
 *Please note that the blurred area will have the username that you chose for your GitHub account.*
 1. Click on the folder called “images.” You should then see a list of .png images.
 1. Towards the upper right of the page, you should see four white buttons (“Create new file”, “Upload files”, “Find file”, and “History”) next to each other, and they should look like this:
