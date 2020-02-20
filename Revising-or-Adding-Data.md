@@ -1,6 +1,6 @@
 _For Staff and Students Contributing Data_
 
-To request access to the shared Google spreadsheet “lc-data," email digitalscholarship@bmc.
+To request access to the shared Google spreadsheet "lc-data," email digitalscholarship@bmc.
 
 # Update data
 
