@@ -20,25 +20,25 @@ Be sure to add the name of the file to the img_src column in the lc-data.csv fil
 
 ## *Upload the Images*
 1. Make sure that you are in your forked Living Campus repository. When you are in your forked Living Campus repository, you should see the following under the main GitHub menu at the top of the page, it will look similar to this:
-![Personal Forked Repository](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/PersonalForkedRepository.png)
+![Personal Forked Repository](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/PersonalForkedRepository.png)
 *Please note that the blurred area will have the username that you chose for your GitHub account.*
 1. Click on the folder called “images.” You should then see a list of .png images.
 1. Towards the upper right of the page, you should see four white buttons (“Create new file”, “Upload files”, “Find file”, and “History”) next to each other, and they should look like this:
-![Create new file / Upload files / Find file / History (Buttons)](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/CreatenewfileUploadfilesFindfileHistoryButtons.png)
+![Create new file / Upload files / Find file / History (Buttons)](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/CreatenewfileUploadfilesFindfileHistoryButtons.png)
 1. Click on the “Upload files” button. You should now see the following:
-![Upload files Page](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/UploadfilesPage.png)
+![Upload files Page](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/UploadfilesPage.png)
 1. Drag your files to this window or upload them by clicking on the hyperlinked words “choose your files”. All the images you select will upload.
 1. In the box that says, “Add files via upload”, leave it empty. You don't need to enter anything here.
 1. Click the green button that says, “Commit changes.”
 
 ## *Push Images to the Original Living Campus Project*
 1. You will then be taken into your main, forked living-campus repository and will see the same page you did at the end of step 10 and beginning of step 11. Switch over to the Pull requests tab by clicking on “Pull requests” (next to the Code tab). It will look like this:
-![Code / Pull requests / Projects / Wiki / Insights / Settings](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/CodePullrequestsProjectsWikiInsightsSettings.png)
+![Code / Pull requests / Projects / Wiki / Insights / Settings](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/CodePullrequestsProjectsWikiInsightsSettings.png)
 1. Click on the green button that says, “New pull request.” You will now see something like this:
-![New pull request](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/Newpullrequest.png)
+![New pull request](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/Newpullrequest.png)
 *Please note that your GitHub username will be where the blur is.*
 1. Click on the green button that says, “Create pull request”. It is in the cream-colored box and looks like this:
-![Create pull request](http://nishachoudhary.com/assets/images/how-to-guides/GitHub/Createpullrequest.png)
+![Create pull request](https://github.com/digbmc/living-campus/blob/master/Wiki%20Images/Createpullrequest.png)
 1. Now you’re done! A staff member will review your pull request and either accept it or ask for revisions.
 
 *For questions and/or additional help with uploading pictures to GitHub, you can contact a Digital Scholarship staff member at [digitalscholarship@brynmawr.edu](mailto:digitalscholarship@brynmawr.edu).*
